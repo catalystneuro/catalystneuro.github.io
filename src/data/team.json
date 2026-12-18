@@ -77,6 +77,14 @@
       "orcid": "https://orcid.org/0000-0002-8297-1753"
     },
     {
+      "name": "Abdalrhman Mostafa",
+      "isActive": true,
+      "role": "Research Software Engineer",
+      "description": "Abdalrhman Mostafa trained as a physician at Mansoura University in Egypt, where his research included work on neurodegenerative disorders. Moving into computational neuroscience, he joined Peter Latham's group at the Gatsby Computational Neuroscience Unit at UCL as a research intern and attended the IBRO-Simons Imbizo, then applied machine learning to physiological time series in industry. As fundraising officer for Arabs in Neuroscience, he secured funding for neuroscience education and built partnerships with funders, industry and academic organisations. At CatalystNeuro, he leads NWB conversion projects with partner labs and contributes to NeuroConv. Outside work, Abdalrhman does calisthenics, plays the violin and is learning Japanese.",
+      "image": "/images/team/abdalrhman_mostafa.jpg",
+      "github": "https://github.com/abdomostafa-cyber"
+    },
+    {
       "name": "Cody Baker, PhD",
       "isActive": false,
       "role": "Former Neurodata Scientist",
