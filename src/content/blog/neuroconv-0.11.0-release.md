@@ -2,7 +2,8 @@
 title: "NeuroConv 0.11.0 Release"
 date: "2026-12-17"
 description: "NeuroConv 0.11.0 gives its interfaces one API for placing data on the session clock, reads events from electrophysiology, imaging, fiber photometry and operant behavior systems through one extraction framework, and adds 3D pose, motion capture, EthoVision and ethogram support for behavior."
-image: "/images/software/neuroconv_logo_for_images.png"
+image: "/images/blog/neuroconv-0110-banner.png"
+imageFit: "contain"
 readTime: "8 min read"
 keywords: ["NeuroConv", "NWB", "neurophysiology", "data conversion", "temporal alignment", "synchronization", "events", "behavior", "pose estimation", "ethogram", "release"]
 ---
