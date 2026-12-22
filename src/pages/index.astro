@@ -4,7 +4,7 @@ import Base from "../layouts/Base.astro";
 import Icon from "../components/Icon.astro";
 import SignalField from "../components/SignalField.astro";
 import Newsletter from "../components/Newsletter.astro";
-import { longDate, slugify, dandiList } from "../lib/format";
+import { longDate, slugify, publicDandisets } from "../lib/format";
 import {
   HERO, STAT_LABELS, WHY, SERVICES, PARTNERS, INSTITUTIONS, FEATURED, TESTIMONIALS, METHODS,
 } from "../data/site-content";
@@ -32,13 +32,13 @@ const posts = (await getCollection("blog"))
 // never drift from the content. "Multi-institution Collaboration" is a
 // placeholder rather than a real institution, so it is excluded.
 const conversions = await getCollection("conversions");
-const fundedProjects = await getCollection("fundedProjects");
+const withPublicData = conversions.filter((c) => publicDandisets(c.data.dandi).length > 0);
 const uniqueInstitutions = new Set(
   conversions.map((c) => c.data.institution).filter((i) => i !== "Multi-institution Collaboration")
 );
 const STATS = [
   { value: String(conversions.length), label: STAT_LABELS.labs },
-  { value: String(fundedProjects.length), label: STAT_LABELS.projects },
+  { value: String(withPublicData.length), label: STAT_LABELS.onDandi },
   { value: String(uniqueInstitutions.size), label: STAT_LABELS.institutions },
 ];
 
@@ -48,8 +48,7 @@ const fill = (s: string) => s.replace("{labs}", String(conversions.length));
 // Evidence for the approach section: the newest conversions that already have
 // a public dandiset, each with the methods it covers.
 const methodSet = new Set(METHODS.map((m) => m.toLowerCase()));
-const recentPublished = conversions
-  .filter((c) => c.data.dandi)
+const recentPublished = withPublicData
   .sort((a, b) => ((a.data.date ?? "") < (b.data.date ?? "") ? 1 : -1))
   .slice(0, 4)
   .map((c) => ({
@@ -57,7 +56,7 @@ const recentPublished = conversions
     institution: c.data.institution,
     href: `/nwb-conversions/${slugify(c.data.lab)}/`,
     methods: (c.data.tags ?? []).filter((t) => methodSet.has(t.toLowerCase())).slice(0, 2),
-    dandi: dandiList(c.data.dandi)[0],
+    dandi: publicDandisets(c.data.dandi)[0],
   }));
 
 const capIcons = ["cloud", "users", "chart", "code"];

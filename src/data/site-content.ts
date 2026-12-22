@@ -18,7 +18,7 @@ export const HERO = {
 // src/pages/index.astro). Only the labels live here.
 export const STAT_LABELS = {
   labs: "Research labs supported",
-  projects: "Grant-funded projects",
+  onDandi: "Labs with public data on DANDI",
   institutions: "Partner institutions",
 };
 

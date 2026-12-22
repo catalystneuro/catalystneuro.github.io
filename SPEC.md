@@ -334,8 +334,8 @@ labs supported". Three steps: **Standardize** — "Convert complex lab formats t
 **Validate** — "Build tested, documented data pipelines"; **Publish** — "Prepare datasets
 for DANDI and reuse".
 
-**Approach.** Stats: **60+** Research Labs, **14** Funded Projects, **25+** Partner
-Institutions. H2: "Scientists who write production software" (the hero now carries
+**Approach.** Stats: Research Labs, Labs with public data on DANDI, Partner Institutions (all counted at
+build time; embargoed dandisets are excluded). H2: "Scientists who write production software" (the hero now carries
 "Research software engineers for neuroscience"). Para: "We bridge the gap
 between academic research and professional software engineering. Our team combines deep
 neuroscience domain expertise with production-grade development practices — delivering

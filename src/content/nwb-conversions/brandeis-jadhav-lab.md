@@ -6,8 +6,10 @@ github: https://github.com/catalystneuro/jadhav-lab-to-nwb
 dandi:
   - url: "https://dandiarchive.org/dandiset/001343"
     name: "001343: Subiculum and CA1 coordination in rats during learning of a novel complex navigational task"
+    embargoed: true
   - url: "https://dandiarchive.org/dandiset/001471"
     name: "001471: Social Cooperative Learning Deficits in a Rat Model of Fragile X Syndrome"
+    embargoed: true
 date: "2024-10"
 tags:
   - electrophysiology
