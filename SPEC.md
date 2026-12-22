@@ -127,7 +127,7 @@ One collection powers **four** views via the `type` field.
 | body | markdown | for guides | Guide pages (`/guides/{slug}`) render the body. |
 
 `type` distribution (current):
-- **core** (4) → NWB Software page "Core Tools": NeuroConv, NWB GUIDE, NWB Inspector, NWB Widgets.
+- **core** (5) → NWB Software page "Core Tools": NeuroConv, NWB GUIDE, nwb-convert, NWB Inspector, MatNWB.
 - **extension** (4) → NWB Software page "Neurodata Extensions": NDX Anatomical Localization,
   NDX Binned Spikes, NDX Fiber Photometry, NDX Sound.
 - **analysis** (6) → Analysis Software page: GuPPy, Neo, SpikeInterface, torch_brain, VAME, Voluseg.

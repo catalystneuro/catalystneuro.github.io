@@ -15,7 +15,8 @@ const funders = new Set(projects.map((p) => p.data.funder)).size;
 const steps = [
   {
     title: "Introductory call",
-    copy: "A free 30-minute conversation about the data, the funder's requirements, and the timeline. We say plainly whether the work needs us, or whether NeuroConv or NWB GUIDE will get the lab there on its own.",
+    copy: "A free 30-minute conversation about the data, the funder's requirements, and the timeline. We say plainly whether the work needs us, or whether NeuroConv, NWB GUIDE, or our nwb-convert skill for Claude Code will get the lab there on its own.",
+    link: { label: "Converting data with nwb-convert", href: "/blog/nwb-convert-skill/" },
   },
   {
     title: "Scope of work",
@@ -78,6 +79,7 @@ const pageLd = [
                 <div>
                   <h3>{s.title}</h3>
                   <p>{s.copy}</p>
+                  {s.link && <a href={s.link.href} class="wwu-step-link">{s.link.label} <Icon name="arrow" size={15} /></a>}
                 </div>
               </li>
             ))}
@@ -121,6 +123,8 @@ const pageLd = [
   .wwu-num { width: 2.4rem; height: 2.4rem; display: grid; place-items: center; font-family: var(--font-mono); font-size: 0.75rem; color: var(--color-blue); background: var(--color-surface); border: 1px solid var(--color-line); border-radius: 0.45rem; }
   .wwu-step h3 { font-size: 1.15rem; padding-top: 0.55rem; }
   .wwu-step p { color: var(--color-ink-muted); line-height: 1.6; margin-top: 0.4rem; }
+  .wwu-step-link { margin-top: 0.5rem; color: var(--color-blue); font-weight: 500; font-size: 0.9375rem; display: inline-flex; align-items: center; gap: 0.35rem; }
+  .wwu-step-link:hover { gap: 0.55rem; }
   .wwu-cols { display: grid; gap: 2.5rem; grid-template-columns: 1fr; align-items: start; }
   @media (min-width: 1000px) { .wwu-cols { grid-template-columns: minmax(0, 46rem) 1fr; } }
   .wwu-cta { padding: 1.8rem; display: flex; flex-direction: column; gap: 0.8rem; align-items: flex-start; position: sticky; top: 6rem; }
