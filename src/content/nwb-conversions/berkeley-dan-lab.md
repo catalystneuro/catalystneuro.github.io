@@ -13,8 +13,10 @@ github: https://github.com/catalystneuro/dan-lab-to-nwb
 dandi:
   - url: "https://dandiarchive.org/dandiset/001617"
     name: "001617: Characterization of Sleep-Wake Patterns and Neural Activity in a Progressive Mouse Model of Parkinson's disease"
+    embargoed: true
   - url: "https://dandiarchive.org/dandiset/001711"
     name: "001711: Characterization of Sleep-Wake Patterns and Motor Behavior in a Progressive Mouse Model of Parkinson's disease"
+    embargoed: true
 date: "2024-12"
 funded_project: "Aligning Science Across Parkinson's"
 species: "Mouse"

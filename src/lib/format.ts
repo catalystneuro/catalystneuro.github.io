@@ -35,6 +35,11 @@ export function dandiList(d: string | { url: string; name?: string }[] | undefin
   return d.map((x) => ({ url: x.url, name: x.name ?? (x.url.split("/").pop() ?? "DANDI") }));
 }
 
+/** The dandisets anyone can open. Embargoed ones do not count as published. */
+export function publicDandisets(d: string | { url: string; name?: string; embargoed?: boolean }[] | undefined) {
+  return dandiList(Array.isArray(d) ? d.filter((x) => !x.embargoed) : d);
+}
+
 export const statusColor = (status: string) => {
   const s = status.toLowerCase();
   if (s === "active") return "green";

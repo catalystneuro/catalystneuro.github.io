@@ -33,7 +33,13 @@ const conversions = defineCollection({
     dandi: z
       .union([
         z.string(),
-        z.array(z.object({ url: z.string(), name: z.string().optional() })),
+        z.array(z.object({
+          url: z.string(),
+          name: z.string().optional(),
+          // Set while the dandiset is embargoed. Remove it when the data is
+          // released, and the lab joins the "data on DANDI" counts.
+          embargoed: z.boolean().optional(),
+        })),
       ])
       .optional(),
     funded_project: z.string().optional(),

@@ -5,10 +5,11 @@ import JsonLd from "../components/JsonLd.astro";
 import { webPage, service, breadcrumbs } from "../lib/schema";
 import PageHeader from "../components/PageHeader.astro";
 import Icon from "../components/Icon.astro";
+import { publicDandisets } from "../lib/format";
 
 // Counts come from the collections so this page cannot drift from the portfolio.
 const conversions = await getCollection("conversions");
-const withDandi = conversions.filter((c) => c.data.dandi).length;
+const withDandi = conversions.filter((c) => publicDandisets(c.data.dandi).length > 0).length;
 const projects = await getCollection("fundedProjects");
 const funders = new Set(projects.map((p) => p.data.funder)).size;
 
