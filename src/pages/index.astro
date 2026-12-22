@@ -160,7 +160,7 @@ const serviceIcons = ["database", "code", "spark"];
             <p class="svc-copy">{s.copy}</p>
             <ul class="svc-features">
               {s.features.map((f) => (
-                <li><Icon name="check" size={15} /> <span>{fill(f)}</span></li>
+                <li><Icon name="check" size={15} /> <span>{typeof f === "string" ? fill(f) : <><a href={f.link.href} {...(f.link.href.startsWith("http") ? { target: "_blank", rel: "noopener" } : {})}>{f.link.label}</a>{f.text}</>}</span></li>
               ))}
             </ul>
             <a href={s.link.href} class="svc-link">{s.link.label} <Icon name="arrow" size={15} /></a>
@@ -348,6 +348,7 @@ const serviceIcons = ["database", "code", "spark"];
   .svc-features { list-style: none; display: flex; flex-direction: column; gap: 0.55rem; margin-bottom: 1.4rem; }
   .svc-features li { display: flex; gap: 0.55rem; font-size: 0.9375rem; color: #3a445e; }
   .svc-features svg { color: var(--color-blue); flex-shrink: 0; margin-top: 0.15rem; }
+  .svc-features a { color: var(--color-blue); font-weight: 500; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
   .svc-link { margin-top: auto; color: var(--color-blue); font-weight: 500; font-size: 0.9375rem; display: inline-flex; align-items: center; gap: 0.35rem; }
   .svc-link:hover { gap: 0.55rem; }
   .caps { margin-top: 1.2rem; display: flex; flex-wrap: wrap; gap: 0.6rem; }

@@ -358,7 +358,7 @@ worry of expensive licensing fees or vendor lock-in." Three service cards:
   Features: Professionalize software through packaging, testing, and documentation; Create
   reproducible workflows for data processing and analysis.
 - **AI in Neuro** — "Leverage AI and machine learning to accelerate neuroscience research."
-  → "Get Started" `/contact`. Features: Develop agents to automate processing steps; Data
+  → "Get Started" `/contact`. Features: nwb-convert (linked); Encore Science (linked); Data
   curation for building neural foundation models; Training in agentic code generation.
 - Additional Capabilities tiles: Cloud Integration, Team Training, Data Analytics, Open Source.
 

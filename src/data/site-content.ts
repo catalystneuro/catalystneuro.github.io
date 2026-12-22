@@ -43,6 +43,9 @@ export const WHY = {
   ],
 };
 
+// A feature is a plain line, or a line that opens with a link to the tool it names.
+type Feature = string | { link: { label: string; href: string }; text: string };
+
 export const SERVICES = {
   eyebrow: "Capabilities",
   title: "Our services",
@@ -59,7 +62,7 @@ export const SERVICES = {
         // {labs} is filled in from the conversions collection in index.astro, so
         // this line cannot drift from the stat band above it.
         "Conversion pipelines built for {labs} labs",
-      ],
+      ] as Feature[],
     },
     {
       title: "Software engineering",
@@ -68,17 +71,24 @@ export const SERVICES = {
       features: [
         "Professionalize software through packaging, testing, and documentation",
         "Create reproducible workflows for data processing and analysis",
-      ],
+      ] as Feature[],
     },
     {
       title: "AI in neuroscience",
       copy: "Apply language models and machine learning to neurophysiology data, built on the same open standards.",
       link: { label: "Learn more", href: "/ai-in-neuroscience/" },
       features: [
-        "Develop agents to automate processing steps",
+        {
+          link: { label: "nwb-convert", href: "/blog/nwb-convert-skill/" },
+          text: ", a Claude Code skill that leads a lab through an NWB conversion",
+        },
+        {
+          link: { label: "Encore Science", href: "https://encorescience.org/" },
+          text: ", a public registry where agents try to reproduce published findings from open data",
+        },
         "Data curation for building neural foundation models",
         "Training in agentic code generation",
-      ],
+      ] as Feature[],
     },
   ],
   capabilities: ["Cloud integration", "Team training", "Data analytics", "Open source"],
