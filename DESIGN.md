@@ -448,6 +448,8 @@ the same world as the hero.
 - **Selects:** the same shell at 0.85rem. A select with a value applied takes `.is-set`,
   which fills it with Wash Blue, borders it Signal Blue, and sets weight 500, so an active
   filter is visible without a separate chip row.
+- **Filter toggle:** a yes-or-no filter is a button with `aria-pressed`, in the same shell as
+  a select. When pressed it takes the same Wash Blue fill and Signal Blue border as `.is-set`.
 - **Search:** a hairline shell containing a 17px Soft Ink magnifier and a borderless input.
 - **Select chevron:** every `select` drops the platform arrow for a 14px hairline chevron in
   Soft Ink, set globally in `global.css`. Page styles must set `background-color`, not the
