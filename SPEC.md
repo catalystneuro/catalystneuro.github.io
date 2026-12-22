@@ -272,7 +272,7 @@ tables, heading anchors. Subtitle on post = `Published on {date} • {readTime} 
 ### 3.5 `/nwb-conversions`
 `nwb-conversions/` collection. Subtitle: "We've collaborated with leading research
 institutions worldwide to advance neuroscience data standardization and analysis."
-- **Filters:** search; Method; Research Area; Institution; Species; Funded Project;
+- **Filters:** search; Published on DANDI (toggle, public dandisets only); Method; Research Area; Institution; Species; Funded Project;
   Group by (none/institution/method/area/species); Sort by.
 - **Method vocabulary** (matched against `tags`): electrophysiology, calcium imaging,
   behavioral tracking, brain-computer interface, fiber photometry, pose estimation, video,
