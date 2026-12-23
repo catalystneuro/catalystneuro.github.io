@@ -12,6 +12,8 @@ import { PUBLICATIONS, FEATURED } from "../data/site-content";
 // client AI engagements that do not exist.
 const software = await getCollection("software");
 const aiTools = software.filter((s) => s.data.type === "ai");
+// nwb-convert is listed with the NWB toolchain, so it is not of type "ai".
+const nwbConvert = software.find((s) => s.data.name === "nwb-convert");
 const torchBrain = software.find((s) => s.data.name === "torch_brain");
 const paper = PUBLICATIONS.find((p) => p.doi === "10.1038/s41597-025-06285-x");
 const vibe = FEATURED.articles.find((a) => a.url.includes("vibe-code"));
@@ -75,6 +77,14 @@ const pageLd = [
             <h3>{paper.title}</h3>
             <p>An agentic chat assistant and a notebook generation pipeline for exploring DANDI datasets with large language models.</p>
             <span class="ai-ev-link">Read the paper <Icon name="arrow-up-right" size={15} /></span>
+          </a>
+        )}
+        {nwbConvert && (
+          <a href="/blog/nwb-convert-skill/" class="card card-hover ai-ev">
+            <span class="ai-ev-kind">Open-source tool</span>
+            <h3>{nwbConvert.data.name}</h3>
+            <p class="ai-clamp">{nwbConvert.data.description}</p>
+            <span class="ai-ev-link">Guide and benchmark <Icon name="arrow" size={15} /></span>
           </a>
         )}
         {aiTools.map((t) => (
