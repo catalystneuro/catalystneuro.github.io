@@ -6,7 +6,7 @@ title: "About CatalystNeuro"
 
 Neurophysiology data collection is exceptionally resource-intensive, requiring significant investment in skilled personnel, specialized equipment, and often involving animal subjects. Each dataset represents countless hours of careful experimentation and holds tremendous potential for advancing our understanding of the brain. Yet despite this value, sharing neurophysiology data remains a major challenge. Labs struggle with technical barriers in standardizing data formats, preserving critical metadata, and developing software that others can use. The result is redundant data collection across the field and isolated software development that limits scientific progress.
 
-CatalystNeuro exists to solve this problem. We provide specialized data and software engineering expertise that enables labs to focus on scientific discovery rather than data infrastructure. By helping researchers implement data standards, develop maintainable software, and create efficient processing pipelines, we ensure that valuable neurophysiology data can be easily shared and reused. Our work accelerates the advancement of neuroscience by facilitating open science and collaboration across the global research community.
+CatalystNeuro exists to solve this problem by developing core data sharing infrastructure and working directly with the researchers who contribute and reuse data. We build open-source tools and standards used across the field, and we provide specialized data and software engineering expertise so that labs can focus on scientific discovery. By helping researchers implement data standards, develop maintainable software, and create efficient processing pipelines, we ensure that valuable neurophysiology data can be easily shared and reused.
 
 ## Who We Are
 
@@ -34,6 +34,18 @@ We partner with individual labs to develop customized solutions, offering both v
 
 We help labs integrate their existing analysis, visualization, and data management tools with the broader open science ecosystem via NWB and DANDI. Our team professionalizes research software through proper packaging, comprehensive testing, and thorough documentation, transforming prototype code into reliable, maintainable tools. We also design reproducible workflows for data processing and analysis, ensuring that research outputs can be shared and replicated across the scientific community.
 
+We contribute to open-source analysis tools used across the neurophysiology community:
+
+- **[SpikeInterface](https://github.com/SpikeInterface/spikeinterface)**: Provides a unified framework for running, comparing, and evaluating spike sorters. A member of our team is a core maintainer.
+- **[VAME](https://github.com/EthoML/VAME)**: Uses deep learning to identify patterns in animal behavior. We develop the library and a desktop application with the Palop Lab at the Gladstone Institutes.
+- **[GuPPy](https://github.com/LernerLab/GuPPy)**: Analyzes fiber photometry recordings, from artifact correction to peak detection. We work with the Lerner Lab at Northwestern University to make it easier to install, more reliable, and compatible with NWB.
+
 ### AI in Neuroscience
 
 We leverage artificial intelligence and machine learning to accelerate neuroscience research. Our services include developing AI agents to automate repetitive processing steps, curating datasets for building neural foundation models, and providing training in agentic code generation. These capabilities enable labs to harness modern AI tools to streamline their research workflows and extract new insights from their data.
+
+We also develop open-source AI tools for sharing and checking data:
+
+- **[nwb-convert](/blog/nwb-convert-skill/)**: A skill for Claude Code that guides a lab through converting its data to NWB and publishing it on DANDI.
+- **[Dandiset Metadata Assistant](https://medit.dandiarchive.org)**: A web application for improving the metadata of a dandiset with the help of an AI assistant. Users review every change before it is saved to the archive. Developed with the Flatiron Institute.
+- **[Encore Science](https://encorescience.org)**: Uses AI agents to test whether a paper's key findings can be reproduced from its shared data. Results are published in a public registry, and labs can run the same checks on their own data with the `encore-science` Python package.
