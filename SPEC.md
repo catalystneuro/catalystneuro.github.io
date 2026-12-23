@@ -170,7 +170,7 @@ Rendered at `/openings` (index) and `/openings/{id}`.
 | `responsibilities` | string[] | yes | Bulleted list on detail page. |
 | `requirements` | string[] | yes | Bulleted list on detail page. |
 
-### 2.6 `team.json` — Team roster (single JSON file, 14 members)
+### 2.6 `team.json` — Team roster (single JSON file, 15 members)
 
 Object with a `members` array. Rendered on `/team`, split by `isActive`.
 
@@ -182,16 +182,16 @@ Object with a `members` array. Rendered on `/team`, split by `isActive`.
 | `description` | string | yes | Bio. |
 | `image` | string path | active only | **Alumni intentionally have no image.** |
 | `github` | string | yes (all) | |
-| `orcid` | string | 13/14 | Missing only for Vincent Provosto. |
+| `orcid` | string | 13/15 | Missing for Vincent Provosto and Abdalrhman Mostafa. |
 | `personalPage` | string | Ben, Luiz | |
 | `twitter` | string | Ben | |
 | `bluesky` | string | Ben | |
 
 Order matters (rendered in array order). Active (8): Ben Dichter (Founder), Luiz Tauffer
 (Lead Neurodata Scientist), Alessio Buccino (Lead Neurodata Scientist), Heberto Mayorquin
-(Sr. Research Software Engineer), Paul Adkisson-Floro (RSE), Szonja Weigl (RSE),
-Alessandra Trapani (RSE), Eivind Hennestad (RSE). Former (6): Cody Baker, Julia Sprenger,
-Vincent Provosto, Garrett Flynn, Felix Pei, Saksham Sharda.
+(Sr. Research Software Engineer), Paul Adkisson-Floro (RSE), Alessandra Trapani (RSE),
+Eivind Hennestad (RSE), Abdalrhman Mostafa (RSE). Former (7): Szonja Weigl, Cody Baker,
+Julia Sprenger, Vincent Provosto, Garrett Flynn, Felix Pei, Saksham Sharda.
 
 ### 2.7 `about.md` — About page body (single markdown file)
 
