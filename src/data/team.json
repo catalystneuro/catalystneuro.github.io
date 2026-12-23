@@ -50,15 +50,6 @@
       "orcid": "https://orcid.org/0009-0005-8943-5450"
     },
     {
-      "name": "Szonja Weigl",
-      "isActive": true,
-      "role": "Research Software Engineer",
-      "description": "Szonja comes from the interdisciplinary field between computer science and neuroscience. She holds a BSc and MSc in Info-Bionics Engineering from Pázmány Péter Catholic University Faculty of Information Technology and Bionics. She brings experience in software development and a passion for building reliable, scalable, and maintainable data analysis tools and pipelines. What she enjoys most about assisting labs convert data to NWB is that every project is unique: each one brings new challenges and opportunities to grow. Outside of work, she loves traveling, rock climbing, and painting.",
-      "image": "/images/team/szonja_weigl.jpg",
-      "github": "https://github.com/weiglszonja",
-      "orcid": "https://orcid.org/0000-0001-6615-1360"
-    },
-    {
       "name": "Alessandra Trapani, PhD",
       "isActive": true,
       "role": "Research Software Engineer",
@@ -83,6 +74,14 @@
       "description": "Abdalrhman Mostafa trained as a physician at Mansoura University in Egypt, where his research included work on neurodegenerative disorders. Moving into computational neuroscience, he joined Peter Latham's group at the Gatsby Computational Neuroscience Unit at UCL as a research intern and attended the IBRO-Simons Imbizo, then applied machine learning to physiological time series in industry. As fundraising officer for Arabs in Neuroscience, he secured funding for neuroscience education and built partnerships with funders, industry and academic organisations. At CatalystNeuro, he leads NWB conversion projects with partner labs and contributes to NeuroConv. Outside work, Abdalrhman does calisthenics, plays the violin and is learning Japanese.",
       "image": "/images/team/abdalrhman_mostafa.jpg",
       "github": "https://github.com/abdomostafa-cyber"
+    },
+    {
+      "name": "Szonja Weigl",
+      "isActive": false,
+      "role": "Former Research Software Engineer",
+      "description": "Szonja Weigl was a major contributor to NeuroConv and ROIExtractors. She also built custom NWB conversion pipelines for many labs across systems neuroscience.",
+      "github": "https://github.com/weiglszonja",
+      "orcid": "https://orcid.org/0000-0001-6615-1360"
     },
     {
       "name": "Cody Baker, PhD",
